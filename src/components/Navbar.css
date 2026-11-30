@@ -1,0 +1,30 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 150px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+nav a img {
+  width: 220px;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  list-style: none;
+}
+nav ul li a {
+  text-transform: uppercase;
+  color: black;
+  text-decoration: none;
+  transition: 0.7s;
+}
+nav ul li a:hover {
+  color: orange;
+  border-bottom: 2px solid orange;
+}

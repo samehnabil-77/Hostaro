@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hero-section {
+  background-color: #4248bd;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 150px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.image-hero {
+  width: 50%;
+}
+.image-hero img {
+  width: 100%;
+}
+.content {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+.fire {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 20px;
+}
+.fire p {
+  font-weight: bold;
+  color: white;
+}
+.fire span {
+  font-weight: bold;
+  color: orange;
+}
+.content h1 {
+  font-size: 75px;
+  font-weight: bold;
+  color: white;
+  line-height: 1.1;
+}
+.content ul {
+  display: flex;
+  gap: 5px;
+  list-style: none;
+  font-size: 20px;
+}
+.content ul li a {
+  text-decoration: none;
+  color: white;
+}
+.content ul li .two {
+  border-bottom: 2px solid white;
+}
+.content ul li .two:hover {
+  border-bottom: 2px solid orange;
+}
+.content .btn {
+  display: flex;
+  gap: 50px;
+}
+.content .btn button {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 2px 30px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-color: orange;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.content .btn button:hover {
+  color: #4248bd;
+  letter-spacing: 1px;
+  background-color: white;
+}
+.content .btn p {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 5px;
+}
+.content .btn span {
+  font-size: 18px;
+  font-weight: bold;
+  color: orange;
+}
